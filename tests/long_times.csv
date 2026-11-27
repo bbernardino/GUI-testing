@@ -1,0 +1,4 @@
+tool,long_test,run,seconds
+playwright,build_hut,1,10.940490291000001
+playwright,build_hut,2,11.048622167
+selenium,build_hut,1,355.41671187500003
